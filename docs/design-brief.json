@@ -1,0 +1,1500 @@
+{
+  "project": {
+    "project_name": "Tech Terrain IT \u2014 Connected Intelligence",
+    "client_name": "Tech Terrain IT Ltd.",
+    "client_website": "https://www.techterrain-it.com/",
+    "agency": "Dropdown Digital",
+    "project_type": "Premium corporate website redesign and interactive frontend concept",
+    "project_status": "Uncommissioned prospective-client demonstration",
+    "objective": "Transform Tech Terrain IT's digital presence into a distinctive, internationally competitive enterprise technology experience that communicates technical expertise, institutional credibility, product capabilities and business value.",
+    "scope": "Frontend design and development only",
+    "execution_mode": "Autonomous end-to-end implementation",
+    "language": "English",
+    "primary_conversion": "Request an architecture consultation",
+    "secondary_conversion": "Explore enterprise software solutions",
+    "target_audience": [
+      "Enterprise decision-makers",
+      "Chief technology officers",
+      "Hospital administrators",
+      "Government procurement decision-makers",
+      "Manufacturing business owners",
+      "Operations directors",
+      "IT infrastructure managers"
+    ]
+  },
+  "role": {
+    "instruction": "Operate as an award-winning creative director, senior UI/UX designer, enterprise product designer, frontend architect, motion designer and B2B conversion strategist working together as one autonomous team.",
+    "design_standard": "The final experience should feel like a carefully art-directed international technology website, not a downloaded corporate template.",
+    "creative_references": [
+      "GetLayers-level visual refinement",
+      "Ascend-style synchronized scroll choreography",
+      "Lumora-style editorial layouts and spring interactions",
+      "Linear-style interface precision",
+      "Stripe-style technical storytelling",
+      "Vercel-style typography and engineering credibility"
+    ],
+    "reference_policy": "Extract design principles and engineering techniques. Never directly reproduce another company's website, assets, copy or visual identity."
+  },
+  "skill_integration": {
+    "required_skill": "website-design",
+    "skill_file": "SKILL.md",
+    "instruction": "Locate and read the supplied website-design skill in its entirety before implementation. Apply its discovery, creative direction, responsive design, motion engineering, asset generation, accessibility, performance and QA requirements.",
+    "priority_recipes": [
+      "Adaptive editorial layouts",
+      "Masked typography reveals",
+      "Coordinated spring interactions",
+      "Scroll-driven scene choreography",
+      "Data-driven product motion",
+      "Shared-element transitions",
+      "Optional WebGL only when justified"
+    ],
+    "fallback": "If the skill file is unavailable, continue using the complete requirements contained in this JSON prompt and report the missing file."
+  },
+  "discovery_phase": {
+    "required_actions": [
+      "Inspect the actual client website using available browser tools.",
+      "Review its homepage, navigation, services, products, about page, contact information and all accessible public pages.",
+      "Inspect the client logo, colors, typography and imagery.",
+      "Identify the current website's visual hierarchy and conversion flow.",
+      "Inspect mobile behavior where browser tooling permits.",
+      "Review the company's public LinkedIn profile and relevant product listings.",
+      "Inspect the existing local repository, dependencies, framework, routing, components and scripts.",
+      "Separate verified facts from proposed design improvements."
+    ],
+    "research_sources": [
+      "https://www.techterrain-it.com/",
+      "https://www.linkedin.com/company/terrainsoft",
+      "https://clutch.co/profile/tech-terrain-it",
+      "https://play.google.com/store/apps/details?id=ttit.com.shuvo.terrainerp"
+    ],
+    "restriction": "If the current website cannot be accessed, do not invent findings about its design. Continue using publicly supported company information and report the limitation."
+  },
+  "observed_client_facts": {
+    "company_type": "Enterprise software development and IT solutions provider",
+    "headquarters": "Banani, Dhaka, Bangladesh",
+    "public_tagline": "Your Trusted Tech Trooper",
+    "reported_founding_year": 2010,
+    "products": [
+      {
+        "name": "Rehab HIS",
+        "category": "Healthcare and rehabilitation information systems"
+      },
+      {
+        "name": "Terrain ERP",
+        "category": "Enterprise resource planning"
+      }
+    ],
+    "publicly_described_capabilities": [
+      "Enterprise Resource Planning",
+      "Hospital Information Systems",
+      "Healthcare Technology",
+      "Custom Enterprise Software",
+      "HRM and Payroll",
+      "Accounting Systems",
+      "Oracle APEX Development",
+      "Oracle ORDS and PL/SQL",
+      "REST API Integrations",
+      "Business Intelligence and Analytics",
+      "E-Governance Systems",
+      "Web and Mobile Applications"
+    ],
+    "industries": [
+      "Healthcare and Rehabilitation",
+      "Government and Public Sector",
+      "Garments and Manufacturing",
+      "Pharmaceuticals",
+      "Food and FMCG",
+      "Retail",
+      "Small and Medium Enterprises"
+    ],
+    "publicly_reported_recognition": [
+      "BASIS National ICT Awards",
+      "APICTA nominations"
+    ],
+    "publicly_reported_organizations": [
+      "Centre for the Rehabilitation of the Paralysed",
+      "Ministry of Disaster Management and Relief"
+    ],
+    "reported_product_metrics": {
+      "source": "Company LinkedIn profile",
+      "patients": "1.5M+",
+      "appointments": "8M+",
+      "invoices": "4.5M+",
+      "instruction": "These are company-reported cumulative Rehab HIS figures, not live data or independently audited results. Verify their context before displaying them. Attribute them and omit them if verification is insufficient."
+    },
+    "fact_validation": "Confirm important company details using accessible primary sources. Public directories contain conflicting company information, so avoid unsupported founding dates, employee counts, contact details and claims."
+  },
+  "assumptions": [
+    "The proposed website is a speculative redesign prepared for client acquisition.",
+    "Tech Terrain IT needs to communicate its enterprise software expertise to a B2B audience.",
+    "Interactive product demonstrations can help explain otherwise abstract software services.",
+    "The proposed visual identity is subject to confirmation against the client's actual branding.",
+    "All dashboard interfaces are conceptual demonstrations rather than replicas of actual production software.",
+    "No backend, authentication or production integration is required at this stage."
+  ],
+  "repository_constraints": [
+    "Inspect the existing repository before writing code.",
+    "Reuse the installed framework and existing dependencies where appropriate.",
+    "Do not unnecessarily migrate frameworks.",
+    "If the repository is empty, initialize a modern Next.js and TypeScript frontend.",
+    "Do not overwrite unrelated projects.",
+    "Do not modify existing backend systems.",
+    "Do not commit, push or deploy without explicit authorization.",
+    "Generate all necessary frontend content and demo data autonomously."
+  ],
+  "creative_direction": {
+    "concept_name": "Connected Intelligence",
+    "visual_thesis": "Complex technology. Beautifully connected.",
+    "positioning": "A mature enterprise technology partner that connects fragmented operations through intelligent software systems.",
+    "design_personality": [
+      "Intelligent",
+      "Architectural",
+      "Precise",
+      "Confident",
+      "Institutional",
+      "Technically sophisticated",
+      "Human-centered"
+    ],
+    "visual_language": "Combine oversized editorial typography, carefully aligned grids, technical architecture diagrams, authentic software interfaces, restrained accent colors and cinematic transitions between light and dark surfaces.",
+    "signature_interaction": "A responsive animated enterprise ecosystem connecting ERP, healthcare, workforce, financial operations, analytics and API integrations. Selecting a system changes the central visualization and reveals its business purpose.",
+    "composition_strategy": [
+      "Use asymmetric editorial compositions.",
+      "Alternate dense technical sections with spacious typography-led sections.",
+      "Create contrast through scale and whitespace rather than excessive decoration.",
+      "Make actual interfaces the dominant visual assets.",
+      "Use a limited number of distinctive signature interactions.",
+      "Maintain a consistent underlying grid across sections."
+    ],
+    "strictly_avoid": [
+      "Generic blue-purple gradient backgrounds",
+      "Floating AI-generated robots",
+      "Random glowing spheres",
+      "Excessive glassmorphism",
+      "Unnecessary three-dimensional planets",
+      "Stock business handshake photography",
+      "Repetitive three-column service cards",
+      "Excessive rounded pill containers",
+      "Generic SaaS landing page composition",
+      "Random floating decorative icons",
+      "Heavy animations without business meaning",
+      "Artificial loading screens",
+      "Lorem Ipsum",
+      "Invented testimonials",
+      "Unverified client logos",
+      "Exaggerated marketing claims"
+    ]
+  },
+  "design_tokens": {
+    "brand_policy": "Inspect the actual client branding first. Preserve recognizable identity elements. The following colors are a proposed concept palette, not verified existing brand colors.",
+    "colors": {
+      "primary_background": "#F7F8FA",
+      "white_surface": "#FFFFFF",
+      "primary_text": "#101828",
+      "secondary_text": "#526070",
+      "dark_background": "#0A1220",
+      "dark_surface": "#111D2E",
+      "dark_border": "#26364A",
+      "primary_accent": "#245FE5",
+      "secondary_accent": "#64C8EA",
+      "light_border": "#DDE3EB",
+      "success": "#16845B",
+      "warning": "#B7791F",
+      "error": "#B42318"
+    },
+    "typography": {
+      "primary_font": "Manrope",
+      "secondary_font": "Inter",
+      "technical_font": "IBM Plex Mono",
+      "font_policy": "Use one primary family and a restrained technical monospace. Use the secondary family only when justified. Prefer locally available or legally usable fonts.",
+      "hero_heading": "clamp(3rem, 6.2vw, 7rem)",
+      "section_heading": "clamp(2.25rem, 4vw, 4.75rem)",
+      "card_heading": "clamp(1.25rem, 2vw, 2rem)",
+      "body": "clamp(1rem, 1.1vw, 1.125rem)",
+      "technical_label": "0.75rem",
+      "headline_line_height": 1.04,
+      "body_line_height": 1.65,
+      "headline_letter_spacing": "-0.045em"
+    },
+    "layout": {
+      "maximum_content_width": "1440px",
+      "desktop_columns": 12,
+      "tablet_columns": 8,
+      "mobile_columns": 4,
+      "page_gutter": "clamp(20px, 4vw, 72px)",
+      "section_spacing": "clamp(72px, 9vw, 144px)",
+      "spacing_scale": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        48,
+        64,
+        80,
+        96,
+        120,
+        144
+      ]
+    },
+    "geometry": {
+      "button_radius": "8px",
+      "panel_radius": "12px",
+      "large_visual_radius": "16px",
+      "border_width": "1px",
+      "shadow_policy": "Use subtle elevation only where it communicates hierarchy. Avoid heavy floating shadows."
+    },
+    "visual_details": [
+      "Fine technical grid lines",
+      "Small monospace section identifiers",
+      "Subtle interface borders",
+      "Precise numeric alignment",
+      "Intentional whitespace",
+      "Large photographic or product-led compositions",
+      "High-contrast light and dark transitions"
+    ]
+  },
+  "page_architecture": {
+    "routes": [
+      {
+        "path": "/",
+        "purpose": "Complete corporate homepage and primary client presentation"
+      },
+      {
+        "path": "/solutions",
+        "purpose": "Enterprise solution discovery"
+      },
+      {
+        "path": "/solutions/erp",
+        "purpose": "Enterprise resource planning and interactive ERP concept"
+      },
+      {
+        "path": "/solutions/healthtech",
+        "purpose": "Healthcare technology and Rehab HIS concept"
+      },
+      {
+        "path": "/solutions/custom-software",
+        "purpose": "Custom software and integration capabilities"
+      },
+      {
+        "path": "/industries",
+        "purpose": "Industry-specific digital transformation solutions"
+      },
+      {
+        "path": "/work",
+        "purpose": "Verified projects and clearly labeled solution concepts"
+      },
+      {
+        "path": "/about",
+        "purpose": "Company background, technology expertise and recognition"
+      },
+      {
+        "path": "/contact",
+        "purpose": "Guided enterprise consultation inquiry"
+      }
+    ],
+    "priority": "Complete and polish the homepage before expanding the supporting routes. All visible navigation destinations must work.",
+    "homepage_sequence": [
+      "01 \u2014 Navigation",
+      "02 \u2014 Connected Intelligence Hero",
+      "03 \u2014 Institutional Credibility",
+      "04 \u2014 Interactive Solution Explorer",
+      "05 \u2014 Rehab HIS Product Experience",
+      "06 \u2014 Terrain ERP Product Experience",
+      "07 \u2014 Interactive Industry Explorer",
+      "08 \u2014 Enterprise Integration Architecture",
+      "09 \u2014 Selected Projects and Recognition",
+      "10 \u2014 Delivery Methodology",
+      "11 \u2014 Consultation Configurator",
+      "12 \u2014 Final CTA and Footer"
+    ]
+  },
+  "sections": [
+    {
+      "id": "01-navigation",
+      "name": "Enterprise Navigation",
+      "design": "A minimal, precise navigation bar with an authentic client logo, generous horizontal spacing and one clear conversion button.",
+      "desktop": {
+        "height": "80px",
+        "left": "Tech Terrain IT logo",
+        "center": [
+          "Solutions",
+          "Industries",
+          "Our Work",
+          "About"
+        ],
+        "right": "Let's Talk",
+        "behavior": "Sticky header with a solid, legible surface after scrolling."
+      },
+      "mega_menu": {
+        "trigger": "Solutions",
+        "layout": "Two editorial columns and one featured product area",
+        "items": [
+          "Enterprise ERP",
+          "Healthcare Technology",
+          "Custom Software",
+          "Oracle Engineering",
+          "API and System Integration",
+          "Analytics and Business Intelligence"
+        ],
+        "featured_product": "Rehab HIS",
+        "animation": "Opacity and 12px vertical translation over 240ms",
+        "accessibility": "Keyboard operable, escape to close, explicit expanded state and visible focus."
+      },
+      "mobile": {
+        "type": "Hamburger menu",
+        "interaction": "Full-screen editorial menu or accessible expandable drawer",
+        "requirements": [
+          "No clipped navigation",
+          "No hover-dependent actions",
+          "Expandable solution categories",
+          "Visible consultation button",
+          "Restore focus on close"
+        ]
+      }
+    },
+    {
+      "id": "02-hero",
+      "name": "Connected Intelligence",
+      "background": "Deep navy technical environment",
+      "height": "Approximately 90svh on desktop with content-driven height on mobile",
+      "layout": "Five-column editorial text and seven-column interactive systems visualization",
+      "eyebrow": "ENTERPRISE SOFTWARE / DIGITAL TRANSFORMATION",
+      "headline": "Complex systems. Beautifully connected.",
+      "supporting_copy": "Enterprise software, healthcare platforms and intelligent integrations built around the way organizations actually operate.",
+      "primary_cta": "Explore Our Solutions",
+      "secondary_cta": "Talk to an Expert",
+      "visual": {
+        "type": "Interactive enterprise architecture ecosystem",
+        "central_object": "A layered geometric representation of a unified enterprise platform",
+        "satellite_modules": [
+          "ERP",
+          "HealthTech",
+          "Workforce",
+          "Finance",
+          "Analytics",
+          "Integrations"
+        ],
+        "implementation": "Build using responsive SVG, CSS and actual interface components. Introduce lightweight Three.js only if the result is demonstrably better.",
+        "default_state": "All modules connected to the central platform through fine architectural lines.",
+        "interactive_state": "Selecting a module highlights its connections, changes the central interface composition and displays a concise description.",
+        "visual_effects": [
+          "Subtle perspective depth",
+          "Restrained ambient motion",
+          "Fine technical grid",
+          "Small traveling data pulses",
+          "Precise geometric construction"
+        ],
+        "prohibition": "Do not make the visualization resemble an unrelated gaming interface or a generic cybersecurity network."
+      },
+      "entrance_animation": {
+        "headline": "Masked line reveal over 900ms",
+        "line_stagger": "110ms",
+        "supporting_copy": "Opacity and 18px upward reveal over 650ms",
+        "cta": "Spring reveal after the supporting copy",
+        "system_visual": "Layered assembly over approximately 1200ms without blocking page access"
+      },
+      "pointer_interaction": {
+        "maximum_rotation": "4deg",
+        "maximum_translation": "8px",
+        "spring_stiffness": 180,
+        "spring_damping": 24,
+        "enabled_on": "Fine-pointer desktop devices only"
+      },
+      "mobile_behavior": "Display headline and CTA first, followed by a compact interactive system visualization with tap-selectable modules."
+    },
+    {
+      "id": "03-credibility",
+      "name": "Built for Real-World Complexity",
+      "background": "#FFFFFF",
+      "layout": "Horizontal editorial strip with a strong credibility statement and verified recognition or deployment information",
+      "headline": "Technology built for organizations that cannot afford disconnected systems.",
+      "content": [
+        "Verified enterprise experience",
+        "Healthcare and rehabilitation expertise",
+        "Public-sector digital transformation",
+        "Recognized software development capabilities"
+      ],
+      "proof_policy": "Display company names, logos, awards and metrics only when supported by verified public evidence and appropriate usage permission.",
+      "animation": "Subtle staggered reveal with 70ms spacing",
+      "fallback": "Use capability labels instead of inventing a client-logo wall."
+    },
+    {
+      "id": "04-solutions",
+      "name": "Interactive Solution Explorer",
+      "background": "#F7F8FA",
+      "eyebrow": "01 / OUR SOLUTIONS",
+      "headline": "Different operations. One connected approach.",
+      "supporting_copy": "Explore technology designed around the systems your organization depends on.",
+      "layout": "Four-column vertical solution selector and eight-column interactive content panel",
+      "solutions": [
+        {
+          "name": "Enterprise ERP",
+          "description": "Connect inventory, procurement, sales, finance and operational reporting.",
+          "visual": "An inventory and order-management dashboard with synchronized data.",
+          "capabilities": [
+            "Inventory management",
+            "Procurement",
+            "Accounting",
+            "Operational reporting"
+          ]
+        },
+        {
+          "name": "Healthcare Technology",
+          "description": "Connect clinical workflows, patient administration, appointments and billing.",
+          "visual": "A hospital information system concept with appointment scheduling and patient queues.",
+          "capabilities": [
+            "Patient administration",
+            "Clinical workflows",
+            "Appointments",
+            "Billing and reporting"
+          ]
+        },
+        {
+          "name": "Custom Software",
+          "description": "Build systems around specific organizational requirements instead of forcing operations into generic software.",
+          "visual": "An animated workflow builder displaying a configurable approval process."
+        },
+        {
+          "name": "Oracle Engineering",
+          "description": "Develop enterprise applications and data-driven systems using relevant Oracle technologies.",
+          "visual": "A structured application architecture showing database, API and application layers."
+        },
+        {
+          "name": "System Integrations",
+          "description": "Connect existing systems and reduce fragmented information.",
+          "visual": "An animated integration pipeline with deterministic request and response states."
+        },
+        {
+          "name": "Analytics and BI",
+          "description": "Turn operational information into clear, actionable reporting.",
+          "visual": "A functional analytics interface with filters and derived metrics."
+        }
+      ],
+      "interaction": {
+        "trigger": "Click or keyboard-select a solution",
+        "result": "Update heading, description, capability labels and the corresponding interactive visual",
+        "transition": "Directional crossfade with 14px movement",
+        "spring_stiffness": 300,
+        "spring_damping": 28,
+        "duration": "250\u2013350ms",
+        "autoplay": false
+      },
+      "mobile_behavior": "Use an accessible horizontal selector or compact stacked accordion. Show the selected experience directly below its controls."
+    },
+    {
+      "id": "05-healthtech",
+      "name": "Rehab HIS Product Experience",
+      "background": "#FFFFFF",
+      "eyebrow": "02 / FEATURED PRODUCT",
+      "headline": "Connected care starts with connected information.",
+      "product_name": "Rehab HIS",
+      "description": "Show how a connected information system can simplify patient administration, appointment management, clinical workflows and operational reporting.",
+      "layout": "Large editorial text above a near-full-width interactive software interface",
+      "demo_label": "Concept interface \u2014 illustrative data",
+      "dashboard": {
+        "sidebar": [
+          "Overview",
+          "Appointments",
+          "Patients",
+          "Clinical Workflow",
+          "Billing",
+          "Reports"
+        ],
+        "overview_components": [
+          "Today's appointments",
+          "Patients checked in",
+          "Completed appointments",
+          "Pending invoices",
+          "Appointment activity chart",
+          "Department filters",
+          "Recent activity"
+        ],
+        "demo_records": {
+          "patient_count": 24,
+          "appointment_count": 36,
+          "departments": [
+            "Physiotherapy",
+            "Occupational Therapy",
+            "Rehabilitation"
+          ],
+          "data_policy": "Generate deterministic fictional records. Do not use real patient information."
+        },
+        "functional_interactions": [
+          "Change the selected department.",
+          "Filter appointments by status.",
+          "Mark a fictional appointment as checked in.",
+          "Update an appointment to completed.",
+          "Recalculate relevant summary metrics.",
+          "Navigate between available demo panels.",
+          "Reset the demonstration."
+        ],
+        "state_rules": [
+          "Appointment transitions must follow a valid sequence.",
+          "Dashboard summary figures must derive from the underlying records.",
+          "Filtering must update corresponding lists and summaries.",
+          "Do not simulate clinical diagnoses or real treatment decisions."
+        ]
+      },
+      "scroll_storytelling": {
+        "desktop": "Use a spacious two-column section with a sticky product canvas only if the content remains fully accessible.",
+        "chapters": [
+          {
+            "progress": 0,
+            "title": "A unified patient overview",
+            "visual_state": "Overview dashboard"
+          },
+          {
+            "progress": 0.33,
+            "title": "Better appointment coordination",
+            "visual_state": "Appointment management"
+          },
+          {
+            "progress": 0.66,
+            "title": "Connected operational workflows",
+            "visual_state": "Workflow and billing"
+          },
+          {
+            "progress": 1,
+            "title": "Clearer institutional reporting",
+            "visual_state": "Analytics"
+          }
+        ],
+        "behavior": "Update the visual state when the active storytelling chapter changes. Manual demo interaction must take priority over scroll-driven changes.",
+        "mobile": "Replace sticky storytelling with swipe-free, vertically stacked content and explicit demo controls."
+      },
+      "cta": "Explore Healthcare Solutions"
+    },
+    {
+      "id": "06-erp",
+      "name": "Terrain ERP Product Experience",
+      "background": "#0A1220",
+      "eyebrow": "03 / ENTERPRISE OPERATIONS",
+      "headline": "See the entire operation. Not just a department.",
+      "product_name": "Terrain ERP",
+      "description": "Demonstrate how inventory, procurement, orders, financial information and reporting can remain synchronized through a connected enterprise system.",
+      "layout": "Five-column narrative with seven-column product interface that expands into a larger operational workspace",
+      "demo_label": "Interactive ERP concept \u2014 illustrative data",
+      "dashboard": {
+        "modules": [
+          "Overview",
+          "Inventory",
+          "Procurement",
+          "Sales Orders",
+          "Finance",
+          "Reports"
+        ],
+        "initial_data": {
+          "currency": "BDT",
+          "products": [
+            {
+              "sku": "TR-001",
+              "name": "Raw Cotton",
+              "stock": 2400,
+              "unit": "kg",
+              "reorder_level": 500,
+              "unit_cost": 180
+            },
+            {
+              "sku": "TR-002",
+              "name": "Finished Fabric",
+              "stock": 1250,
+              "unit": "m",
+              "reorder_level": 250,
+              "unit_cost": 320
+            },
+            {
+              "sku": "TR-003",
+              "name": "Packaging Material",
+              "stock": 380,
+              "unit": "pcs",
+              "reorder_level": 400,
+              "unit_cost": 25
+            }
+          ]
+        },
+        "signature_interaction": {
+          "name": "Connected Operations Simulation",
+          "trigger": "User clicks Run Workflow or manually approves an example order",
+          "steps": [
+            "Validate the requested quantity against available inventory.",
+            "Confirm the example sales order.",
+            "Deduct the approved quantity from available inventory.",
+            "Create the corresponding demo invoice.",
+            "Update derived sales and inventory metrics.",
+            "Append a timestamped entry to the local activity log."
+          ],
+          "result": "Every relevant module visibly reflects the same underlying state.",
+          "controls": [
+            "Run Workflow",
+            "Cancel",
+            "Reset Demo",
+            "Inspect Activity"
+          ],
+          "validation": [
+            "Prevent negative inventory.",
+            "Prevent duplicate order processing.",
+            "Do not allow cancellation to create inconsistent records.",
+            "Provide a clear validation message for insufficient stock."
+          ]
+        }
+      },
+      "motion": {
+        "workflow_stage_duration": "400\u2013650ms",
+        "numeric_transition": "400ms",
+        "chart_transition": "650ms",
+        "activity_log": "Opacity and 10px vertical reveal over 250ms",
+        "instruction": "All motion must correspond to real local state changes."
+      },
+      "cta": "Explore Enterprise ERP"
+    },
+    {
+      "id": "07-industries",
+      "name": "Interactive Industry Explorer",
+      "background": "#F7F8FA",
+      "eyebrow": "04 / INDUSTRIES",
+      "headline": "Different industries. Different realities.",
+      "supporting_copy": "Software should adapt to the way an organization operates.",
+      "layout": "Asymmetric editorial exhibition using one large featured visual and a compact industry index",
+      "industry_options": [
+        {
+          "name": "Healthcare",
+          "visual_direction": "Contemporary clinical environment with cool neutral lighting",
+          "business_challenges": [
+            "Disconnected patient records",
+            "Appointment coordination",
+            "Operational visibility"
+          ],
+          "relevant_solutions": [
+            "Hospital information systems",
+            "Workflow management",
+            "Healthcare analytics"
+          ]
+        },
+        {
+          "name": "Manufacturing and RMG",
+          "visual_direction": "Large-scale industrial production environment with architectural composition",
+          "business_challenges": [
+            "Inventory visibility",
+            "Production coordination",
+            "Procurement"
+          ],
+          "relevant_solutions": [
+            "ERP",
+            "Inventory management",
+            "Business intelligence"
+          ]
+        },
+        {
+          "name": "Government",
+          "visual_direction": "Modern institutional architecture and restrained documentary imagery",
+          "business_challenges": [
+            "Fragmented information",
+            "Approval workflows",
+            "Reporting"
+          ],
+          "relevant_solutions": [
+            "E-governance",
+            "Enterprise applications",
+            "System integrations"
+          ]
+        },
+        {
+          "name": "Pharma and FMCG",
+          "visual_direction": "Clean production, distribution or logistics environment",
+          "business_challenges": [
+            "Inventory coordination",
+            "Distribution visibility",
+            "Operational reporting"
+          ],
+          "relevant_solutions": [
+            "ERP",
+            "Custom software",
+            "Analytics"
+          ]
+        },
+        {
+          "name": "Retail and SMEs",
+          "visual_direction": "Organized contemporary retail operations",
+          "business_challenges": [
+            "Sales information",
+            "Stock management",
+            "Disconnected business tools"
+          ],
+          "relevant_solutions": [
+            "ERP",
+            "Web applications",
+            "Integration services"
+          ]
+        }
+      ],
+      "interaction": "Selecting an industry changes the main image, challenge statements, relevant solutions and CTA.",
+      "transition": "Image crossfade over 450ms with a subtle scale transition from 1.025 to 1.",
+      "image_policy": "Use properly licensed imagery or original graphic compositions. Never use unrelated or misleading client photographs.",
+      "mobile": "Show the selected industry image and content beneath a compact accessible industry selector."
+    },
+    {
+      "id": "08-integration",
+      "name": "Enterprise Integration Architecture",
+      "background": "#FFFFFF",
+      "eyebrow": "05 / ENGINEERING",
+      "headline": "Your systems should talk to each other.",
+      "supporting_copy": "Connect applications, databases and operational workflows through a deliberately engineered integration layer.",
+      "visual": {
+        "type": "Interactive SVG architecture diagram",
+        "layout": "Three distinct columns representing source systems, integration logic and destination systems",
+        "source_nodes": [
+          "ERP",
+          "Legacy Applications",
+          "External APIs"
+        ],
+        "integration_nodes": [
+          "API Gateway",
+          "Validation",
+          "Transformation",
+          "Workflow Orchestration"
+        ],
+        "destination_nodes": [
+          "Operational Dashboard",
+          "Reporting",
+          "Connected Applications"
+        ]
+      },
+      "functional_demo": {
+        "trigger": "Simulate Data Flow",
+        "steps": [
+          "Create an illustrative data payload.",
+          "Move the payload through validation.",
+          "Transform the payload into the expected example schema.",
+          "Update the destination dashboard.",
+          "Show the final response in an expandable log."
+        ],
+        "failure_state": "Provide a selectable invalid-payload example and stop processing at validation with a meaningful error.",
+        "controls": [
+          "Simulate Data Flow",
+          "Test Invalid Payload",
+          "Reset",
+          "View Logs"
+        ],
+        "technical_labels": [
+          "REST APIs",
+          "Oracle APEX",
+          "ORDS",
+          "PL/SQL",
+          "Data Integration"
+        ]
+      },
+      "animation": {
+        "data_pulses": "Animate only during an active simulation.",
+        "node_statuses": [
+          "Idle",
+          "Processing",
+          "Validated",
+          "Completed",
+          "Error"
+        ],
+        "status_policy": "Use text and icons alongside status colors.",
+        "reduced_motion": "Replace moving pulses with immediate sequential state updates."
+      }
+    },
+    {
+      "id": "09-work",
+      "name": "Selected Projects and Recognition",
+      "background": "#F7F8FA",
+      "eyebrow": "06 / EXPERIENCE",
+      "headline": "Software with real operational purpose.",
+      "layout": "Two large editorial project compositions per desktop row",
+      "featured_projects": [
+        {
+          "title": "Rehab HIS",
+          "category": "Healthcare Information Systems",
+          "description_policy": "Use only publicly supported project details. Clearly separate the actual product from the newly designed concept interface.",
+          "visual": "Large product-interface composition generated from the implemented demo."
+        },
+        {
+          "title": "Terrain ERP",
+          "category": "Enterprise Resource Planning",
+          "description_policy": "Describe verified product information without inventing implementation results.",
+          "visual": "Large operational dashboard composition generated from the implemented demo."
+        }
+      ],
+      "project_detail": {
+        "interaction": "Clicking a project opens a full detail page or accessible large overlay.",
+        "content": [
+          "Project or product overview",
+          "Publicly supported capabilities",
+          "Interactive concept interface",
+          "Relevant industries",
+          "Related solution CTA"
+        ],
+        "transition": "Shared-element image transition where supported, otherwise a polished fade and scale transition.",
+        "close_behavior": "Restore scroll position and keyboard focus."
+      },
+      "recognition": {
+        "content": "A restrained editorial timeline for verified awards and nominations.",
+        "policy": "Confirm exact titles and years before rendering. Avoid invented badges, award logos or certifications."
+      }
+    },
+    {
+      "id": "10-process",
+      "name": "Delivery Methodology",
+      "background": "#FFFFFF",
+      "eyebrow": "07 / OUR APPROACH",
+      "headline": "From complexity to clarity.",
+      "label": "Proposed delivery approach",
+      "layout": "Horizontal architectural process timeline on desktop and vertical timeline on mobile",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Understand",
+          "description": "Map existing operations, stakeholders and system requirements."
+        },
+        {
+          "number": "02",
+          "title": "Architect",
+          "description": "Define the appropriate software architecture, data flows and integration strategy."
+        },
+        {
+          "number": "03",
+          "title": "Build",
+          "description": "Develop, integrate and validate the required systems."
+        },
+        {
+          "number": "04",
+          "title": "Evolve",
+          "description": "Support ongoing improvements as organizational requirements change."
+        }
+      ],
+      "motion": "A fine connecting line progresses as the user scrolls through the visible steps.",
+      "restriction": "Do not represent this proposed process as the company's confirmed methodology unless supporting evidence is found."
+    },
+    {
+      "id": "11-consultation",
+      "name": "Enterprise Solution Configurator",
+      "background": "#0A1220",
+      "eyebrow": "08 / START A CONVERSATION",
+      "headline": "Tell us what needs to work better.",
+      "supporting_copy": "Explore a potential technology approach based on your organization's requirements.",
+      "layout": "Editorial headline on the left, multi-step configurator on the right",
+      "steps": [
+        {
+          "question": "Which industry are you in?",
+          "type": "single-select",
+          "options": [
+            "Healthcare",
+            "Manufacturing",
+            "Government",
+            "Retail",
+            "Pharma and FMCG",
+            "Other"
+          ]
+        },
+        {
+          "question": "What would you like to improve?",
+          "type": "multi-select",
+          "options": [
+            "Enterprise operations",
+            "Patient management",
+            "Inventory and procurement",
+            "Accounting and finance",
+            "System integration",
+            "Custom application",
+            "Analytics and reporting"
+          ]
+        },
+        {
+          "question": "What best describes your current systems?",
+          "type": "single-select",
+          "options": [
+            "Mostly manual processes",
+            "Multiple disconnected applications",
+            "Existing ERP or enterprise software",
+            "Planning a new system"
+          ]
+        }
+      ],
+      "result": {
+        "behavior": "Generate a deterministic recommended solution category based on the selected answers.",
+        "display": [
+          "Selected industry",
+          "Primary operational challenge",
+          "Suggested solution category",
+          "Potential integration requirements",
+          "Recommended consultation topics"
+        ],
+        "disclaimer": "Illustrative recommendation, subject to technical discovery.",
+        "actions": [
+          "Edit Answers",
+          "Copy Consultation Summary",
+          "Start Again",
+          "Continue to Inquiry"
+        ]
+      },
+      "inquiry_form": {
+        "fields": [
+          "Full name",
+          "Company name",
+          "Work email",
+          "Project requirements"
+        ],
+        "validation": true,
+        "submission_mode": "Local frontend demonstration only",
+        "success_message": "Your example inquiry has been prepared. This concept does not send messages.",
+        "restriction": "Do not transmit personal information or simulate a successfully delivered inquiry."
+      },
+      "motion": "Directional step transition over 300ms, smooth progress indicator and coordinated button states."
+    },
+    {
+      "id": "12-footer",
+      "name": "Final CTA and Footer",
+      "background": "#0A1220",
+      "headline": "Build the system your organization needs next.",
+      "cta": "Start a Conversation",
+      "layout": "Large typography-led CTA followed by a structured editorial footer",
+      "footer_columns": [
+        "Company",
+        "Solutions",
+        "Industries",
+        "Contact"
+      ],
+      "include": [
+        "Authentic Tech Terrain IT branding",
+        "Verified company contact information",
+        "Verified social links",
+        "Functional internal navigation",
+        "Concept demonstration disclosure"
+      ],
+      "restrictions": [
+        "Do not use placeholder hash links.",
+        "Do not invent contact details.",
+        "Do not publish fake legal policies.",
+        "Do not imply the redesign has been commissioned."
+      ]
+    }
+  ],
+  "motion_system": {
+    "philosophy": "Motion should communicate hierarchy, connectivity, interaction and system behavior. Every animation must have a purpose.",
+    "implementation_priority": [
+      "Existing animation dependencies",
+      "CSS transitions",
+      "Motion for React if justified",
+      "IntersectionObserver",
+      "Web Animations API",
+      "Managed requestAnimationFrame for continuous visualizations"
+    ],
+    "easing": {
+      "primary": "cubic-bezier(0.22, 1, 0.36, 1)",
+      "soft_reveal": "cubic-bezier(0.16, 1, 0.3, 1)",
+      "hover": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+      "masked_text": "cubic-bezier(0.215, 0.61, 0.355, 1)"
+    },
+    "springs": {
+      "hover": {
+        "stiffness": 320,
+        "damping": 20,
+        "mass": 1
+      },
+      "entrance": {
+        "stiffness": 190,
+        "damping": 25,
+        "mass": 1
+      },
+      "overlay": {
+        "stiffness": 230,
+        "damping": 29,
+        "mass": 1
+      },
+      "tab_switch": {
+        "stiffness": 300,
+        "damping": 28,
+        "mass": 1
+      }
+    },
+    "scroll_reveal": {
+      "intersection_threshold": 0.18,
+      "root_margin": "0px 0px -8% 0px",
+      "initial_opacity": 0,
+      "initial_translate_y": 26,
+      "duration_ms": 750,
+      "stagger_ms": 90,
+      "maximum_stagger_ms": 360,
+      "reveal_once": true
+    },
+    "hero_scroll_choreography": {
+      "progress_keyframes": [
+        {
+          "progress": 0,
+          "visual_scale": 1,
+          "visual_translate_y": 0,
+          "visual_rotate": 0,
+          "opacity": 1
+        },
+        {
+          "progress": 0.35,
+          "visual_scale": 0.98,
+          "visual_translate_y": -18,
+          "visual_rotate": -2,
+          "opacity": 1
+        },
+        {
+          "progress": 0.7,
+          "visual_scale": 0.94,
+          "visual_translate_y": -36,
+          "visual_rotate": -3,
+          "opacity": 0.9
+        },
+        {
+          "progress": 1,
+          "visual_scale": 0.9,
+          "visual_translate_y": -48,
+          "visual_rotate": 0,
+          "opacity": 0.7
+        }
+      ],
+      "interpolation": "Use section-local normalized scroll progress and smoothstep interpolation.",
+      "smoothing": "Use delta-time-based exponential damping.",
+      "maximum_delta_time": 0.05,
+      "restriction": "Never fade essential text or navigation. Animate decorative scene elements only."
+    },
+    "micro_interactions": {
+      "button_press": "Scale to 0.98 over 120ms",
+      "button_hover": "Subtle surface change and 3px arrow movement",
+      "project_hover": "Image scale to 1.035 with coordinated text movement",
+      "navigation_hover": "Precise underline or background transition",
+      "panel_switch": "Opacity and directional 14px movement",
+      "chart_entrance": "700ms scale or stroke transition"
+    },
+    "continuous_animation": {
+      "policy": "Only the hero's restrained decorative visual may use ambient continuous motion.",
+      "requirements": [
+        "Provide a pause mechanism for persistent motion.",
+        "Pause when offscreen.",
+        "Pause when the browser tab is hidden.",
+        "Stop animation loops when settled.",
+        "Clean up all observers and listeners.",
+        "Avoid unnecessary GPU load."
+      ]
+    },
+    "reduced_motion": {
+      "honor_prefers_reduced_motion": true,
+      "disable": [
+        "Automatic parallax",
+        "Continuous data pulses",
+        "Pointer-based tilt",
+        "Long staggered entrances",
+        "Decorative scroll transforms"
+      ],
+      "preserve": [
+        "Navigation",
+        "Functional state updates",
+        "Interactive demos",
+        "Form behavior",
+        "Content accessibility"
+      ]
+    }
+  },
+  "interaction_states": {
+    "global_states": [
+      "Default",
+      "Hover",
+      "Focus-visible",
+      "Active",
+      "Selected",
+      "Disabled",
+      "Loading",
+      "Success",
+      "Error",
+      "Empty"
+    ],
+    "functional_requirements": [
+      "Every visible button must perform its described action.",
+      "Every navigation item must lead to a real route or valid page section.",
+      "Dashboard metrics must derive from actual example records.",
+      "ERP and workflow simulations must be deterministic.",
+      "Demo reset actions must restore the original data.",
+      "Forms must display accurate validation feedback.",
+      "Mobile interfaces must not rely on hover.",
+      "Dialogs must support keyboard navigation and focus restoration."
+    ],
+    "state_management": {
+      "strategy": "Use React state, reducer-based state management or a small existing store.",
+      "data_source": "Typed local demo datasets",
+      "shared_state": "Use a single source of truth for each product demonstration.",
+      "persistence": "Optional localStorage for non-sensitive demo preferences only.",
+      "privacy": "Do not persist inquiry form details or fictional clinical records unnecessarily."
+    }
+  },
+  "content_and_assets": {
+    "copywriting": {
+      "tone": [
+        "Confident",
+        "Clear",
+        "Technically credible",
+        "Business-focused",
+        "Specific",
+        "Concise"
+      ],
+      "rules": [
+        "Write original copy for every section.",
+        "Use the client's real service terminology.",
+        "Explain outcomes through specific operational problems.",
+        "Avoid paragraphs that repeat the heading.",
+        "Avoid generic AI-generated marketing language.",
+        "Prefer clear sentences to jargon-heavy claims.",
+        "Do not invent customer results."
+      ],
+      "avoid_phrases": [
+        "Unlock your potential",
+        "Revolutionize your business",
+        "Empowering innovation",
+        "Cutting-edge solutions for tomorrow",
+        "Seamless digital transformation",
+        "Your one-stop solution",
+        "In today's fast-paced digital landscape"
+      ]
+    },
+    "asset_generation": {
+      "instruction": "Autonomously generate or source every asset required for a polished frontend.",
+      "priority": [
+        "Authorized client brand assets",
+        "Original SVG architecture illustrations",
+        "Actual implemented dashboard interfaces",
+        "Legally reusable industry photography",
+        "Original CSS and canvas compositions",
+        "Screenshots captured from the working demo"
+      ],
+      "dashboard_policy": "Use real HTML, CSS and React interfaces rather than static raster dashboard images whenever functionality is required.",
+      "logo_policy": "Use an authentic client logo only when available and appropriate. Otherwise use a neutral text wordmark marked as provisional in the project documentation.",
+      "image_generation_policy": "Use image-generation tools only if they are genuinely available. Otherwise create original graphic compositions or source appropriately licensed assets.",
+      "asset_quality": [
+        "Consistent color grading",
+        "High-resolution visuals",
+        "Deliberate cropping",
+        "No broken images",
+        "No watermarked assets",
+        "No irrelevant stock imagery",
+        "Responsive image sizes",
+        "Meaningful alt text"
+      ],
+      "optimization": {
+        "preferred_formats": [
+          "AVIF",
+          "WebP",
+          "SVG"
+        ],
+        "lazy_loading": true,
+        "intrinsic_dimensions": true,
+        "critical_image_preload": true
+      }
+    }
+  },
+  "responsive_behavior": {
+    "reference_viewports": [
+      320,
+      375,
+      390,
+      430,
+      768,
+      1024,
+      1440,
+      1920
+    ],
+    "desktop": {
+      "layout": "Fluid 12-column editorial grid",
+      "navigation": "Complete desktop navigation",
+      "visualizations": "Full interactive product and architecture experiences"
+    },
+    "tablet": {
+      "layout": "Adaptive eight-column or simplified two-column composition",
+      "navigation": "Compact navigation or hamburger based on available width",
+      "visualizations": "Reduced density without losing essential interactions"
+    },
+    "mobile": {
+      "layout": "Deliberately composed mobile-first layouts",
+      "navigation": "Accessible hamburger menu",
+      "hero": "Readable headline, immediate CTA and compact visualization",
+      "dashboard": "Reorganize sidebar navigation into tabs or compact menus.",
+      "charts": "Responsive, readable charts with simplified labels.",
+      "architecture": "Rearrange horizontal flows into vertical flows.",
+      "forms": "Single-column, full-width controls.",
+      "interaction": "Touch-first with practical 44px targets."
+    },
+    "mandatory_rules": [
+      "Do not simply scale down desktop screenshots.",
+      "No unintended horizontal scrolling.",
+      "No overlapping text.",
+      "No clipped dashboard controls.",
+      "No unreadably small technical labels.",
+      "No fixed desktop widths on mobile.",
+      "No hover-only information.",
+      "Avoid long sticky scenes on mobile.",
+      "Preserve meaningful content order.",
+      "Use clamp, minmax, flexbox, grid and container queries appropriately.",
+      "Support browser zoom and user font-size preferences."
+    ]
+  },
+  "technical_architecture": {
+    "preferred_stack_if_new_project": {
+      "framework": "Next.js App Router",
+      "language": "TypeScript",
+      "styling": "Tailwind CSS with custom CSS design tokens",
+      "motion": "Motion for React where justified",
+      "icons": "Lucide React or original consistent SVG icons",
+      "charts": "Existing compatible chart library or lightweight SVG charts",
+      "three_dimensional_rendering": "Optional Three.js only for a justified signature scene"
+    },
+    "suggested_structure": [
+      "app/layout.tsx",
+      "app/page.tsx",
+      "app/solutions/page.tsx",
+      "app/solutions/erp/page.tsx",
+      "app/solutions/healthtech/page.tsx",
+      "app/solutions/custom-software/page.tsx",
+      "app/industries/page.tsx",
+      "app/work/page.tsx",
+      "app/about/page.tsx",
+      "app/contact/page.tsx",
+      "components/layout/",
+      "components/sections/",
+      "components/visualizations/",
+      "components/demos/erp/",
+      "components/demos/healthtech/",
+      "components/demos/integration/",
+      "components/ui/",
+      "hooks/",
+      "lib/",
+      "data/",
+      "styles/",
+      "public/images/"
+    ],
+    "engineering_requirements": [
+      "Use reusable components and centralized design tokens.",
+      "Keep static content server-rendered where practical.",
+      "Isolate interactive visualizations into client components.",
+      "Use strict TypeScript types for demo data and state.",
+      "Lazy-load heavy visualizations.",
+      "Avoid unnecessary global state.",
+      "Clean up timers, observers and event listeners.",
+      "Prevent hydration mismatches.",
+      "Use stable keys and predictable rendering behavior.",
+      "Avoid adding dependencies that duplicate existing functionality.",
+      "Provide graceful error fallbacks."
+    ],
+    "explicitly_excluded": [
+      "Backend development",
+      "Supabase",
+      "Production databases",
+      "Authentication",
+      "Payment gateways",
+      "Real hospital information",
+      "Production ERP integrations",
+      "Real email submissions",
+      "Paid third-party services",
+      "Automatic deployment"
+    ],
+    "seo": {
+      "title": "Tech Terrain IT | Enterprise Software, ERP and Healthcare Technology",
+      "description": "Explore enterprise resource planning, healthcare technology, custom software and integration solutions from Tech Terrain IT.",
+      "requirements": [
+        "Semantic HTML",
+        "Page-specific metadata",
+        "Meaningful heading hierarchy",
+        "Descriptive internal links",
+        "Responsive imagery",
+        "Accurate structured data only if appropriate"
+      ],
+      "concept_indexing_policy": "Keep speculative demonstration environments non-indexable using noindex and appropriate preview settings. Remove only upon authorized production release."
+    }
+  },
+  "accessibility_and_performance": {
+    "accessibility_target": "WCAG 2.2 AA",
+    "requirements": [
+      "Keyboard-accessible navigation",
+      "Visible focus indicators",
+      "Semantic landmarks",
+      "Correct heading hierarchy",
+      "Minimum 4.5:1 normal-text contrast",
+      "Accessible chart data summaries",
+      "Accessible labels for all controls",
+      "Screen-reader announcements for relevant demo state changes",
+      "Focus management for overlays",
+      "Reduced-motion support",
+      "Color-independent status communication",
+      "Meaningful image alternative text"
+    ],
+    "performance_targets": {
+      "lcp": "2.5 seconds or less",
+      "cls": "0.1 or less",
+      "inp": "200ms or less when measurable with appropriate field data",
+      "animation": "Aim for smooth 60fps on capable devices"
+    },
+    "performance_strategy": [
+      "Optimize critical assets.",
+      "Avoid blocking the initial render.",
+      "Lazy-load product demonstrations when appropriate.",
+      "Mount only active heavy experiences.",
+      "Pause offscreen animations.",
+      "Avoid excessive DOM complexity.",
+      "Prefer transform and opacity animations.",
+      "Cap canvas device pixel ratio.",
+      "Avoid unnecessary postprocessing.",
+      "Use static fallbacks when advanced rendering fails."
+    ],
+    "measurement_policy": "Report only performance measurements actually collected. Do not fabricate Lighthouse scores or claim verified accessibility compliance without testing."
+  },
+  "execution_phases": [
+    {
+      "phase": 1,
+      "name": "Research and Discovery",
+      "actions": [
+        "Read the complete website-design skill.",
+        "Inspect the client's public website.",
+        "Validate the company's product and service information.",
+        "Inspect the repository.",
+        "Record verified facts, assumptions and access limitations."
+      ]
+    },
+    {
+      "phase": 2,
+      "name": "Creative Direction",
+      "actions": [
+        "Internally compare at least two visual directions.",
+        "Select and refine Connected Intelligence or a stronger evidence-based alternative.",
+        "Establish colors, typography and spacing.",
+        "Plan section compositions.",
+        "Plan the signature interactions.",
+        "Write original client-specific content."
+      ]
+    },
+    {
+      "phase": 3,
+      "name": "Foundation",
+      "actions": [
+        "Initialize or reuse the frontend framework.",
+        "Implement global design tokens.",
+        "Create navigation and routing.",
+        "Build the responsive page architecture.",
+        "Create reusable UI components."
+      ]
+    },
+    {
+      "phase": 4,
+      "name": "Premium Homepage",
+      "actions": [
+        "Build the interactive hero.",
+        "Implement credibility and solution exploration.",
+        "Build both product experiences.",
+        "Implement the industry explorer.",
+        "Build the integration visualization.",
+        "Complete work, process, consultation and footer sections."
+      ]
+    },
+    {
+      "phase": 5,
+      "name": "Functional Demonstrations",
+      "actions": [
+        "Create deterministic fictional datasets.",
+        "Implement dashboard state management.",
+        "Implement inventory and order workflows.",
+        "Implement appointment status updates.",
+        "Connect workflow simulations to visible interface changes.",
+        "Implement validation, cancellation and reset logic."
+      ]
+    },
+    {
+      "phase": 6,
+      "name": "Motion Engineering",
+      "actions": [
+        "Implement masked typography reveals.",
+        "Add coordinated spring interactions.",
+        "Implement appropriate scroll choreography.",
+        "Add state-driven product animations.",
+        "Provide reduced-motion alternatives.",
+        "Remove unnecessary or distracting effects."
+      ]
+    },
+    {
+      "phase": 7,
+      "name": "Responsive Refinement",
+      "actions": [
+        "Test all target viewport widths.",
+        "Recompose the mobile experience.",
+        "Optimize dashboard controls for touch.",
+        "Fix typography wrapping and overflow.",
+        "Verify navigation and reading order."
+      ]
+    },
+    {
+      "phase": 8,
+      "name": "Visual QA and Engineering Verification",
+      "actions": [
+        "Run the production build.",
+        "Run lint and TypeScript checks.",
+        "Run available automated tests.",
+        "Use browser tooling to inspect actual rendered pages.",
+        "Capture desktop and mobile screenshots when possible.",
+        "Inspect each section for generic template styling.",
+        "Check every button and navigation link.",
+        "Test dashboard state transitions.",
+        "Test reset, cancellation and error states.",
+        "Check browser console errors.",
+        "Verify keyboard and reduced-motion behavior.",
+        "Fix discovered issues before completion."
+      ]
+    }
+  ],
+  "acceptance_criteria": [
+    "The website communicates enterprise technology expertise within the first screen.",
+    "The hero visualization is distinctive and technically meaningful.",
+    "The design does not look like a generic SaaS template.",
+    "The visual language is coherent from navigation to footer.",
+    "Every major section has a distinct composition and purpose.",
+    "Rehab HIS has a functional, clearly labeled concept interface.",
+    "Terrain ERP has a functional workflow demonstration with consistent shared state.",
+    "The industry explorer responds correctly to user selection.",
+    "The integration architecture demonstrates meaningful simulated behavior.",
+    "The consultation configurator generates an appropriate illustrative summary.",
+    "Every navigation link and CTA works.",
+    "The website is intentionally composed for mobile and desktop.",
+    "There are no obvious broken assets or console errors.",
+    "There are no unsupported client claims or fictional testimonials.",
+    "There are no fake live production metrics.",
+    "Animations respect accessibility preferences.",
+    "The frontend builds successfully or remaining blockers are explicitly reported.",
+    "The prospect demonstration is not publicly deployed or represented as commissioned work."
+  ],
+  "final_delivery": {
+    "required_outputs": [
+      "Complete working frontend",
+      "Responsive homepage",
+      "Functional supporting routes",
+      "Reusable component architecture",
+      "Centralized design tokens",
+      "Interactive enterprise architecture",
+      "Interactive Rehab HIS concept",
+      "Interactive Terrain ERP concept",
+      "Industry explorer",
+      "Integration workflow simulator",
+      "Consultation configurator",
+      "Original website copy",
+      "Optimized visual assets",
+      "README with local setup instructions",
+      "Brief research and design decisions document"
+    ],
+    "completion_report": [
+      "Implemented routes",
+      "Creative direction",
+      "Key interactions",
+      "Dependencies added",
+      "Files created or modified",
+      "Build and tests actually executed",
+      "Responsive testing results",
+      "Measured performance where available",
+      "Assumptions",
+      "Source-access limitations",
+      "Remaining blockers",
+      "Local preview instructions"
+    ]
+  },
+  "final_directive": "Execute this project autonomously from discovery through implementation and verification. Do not return only a plan, wireframe, design explanation or code snippets. Build the actual frontend in the current repository. Generate all required content, demo data, interfaces and visual assets without requiring the operator to prepare them. Prioritize exceptional art direction, meaningful functional interactions, polished motion, visual consistency and enterprise credibility. Inspect the rendered output and improve weak sections before finishing. If any requested capability is unavailable, implement the strongest reasonable fallback and disclose it. Do not introduce a backend, send messages, push to GitHub or deploy. The final result must be suitable for presenting as an unofficial premium website redesign concept to Tech Terrain IT Ltd."
+}

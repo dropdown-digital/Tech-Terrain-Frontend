@@ -1,0 +1,6 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {initialERP,approveOrder,appointments,nextAppointment} from '../lib/data';
+test('ERP transaction atomically updates stock and invoice without mutating input',()=>{const before=initialERP();const after=approveOrder(before,'TR-002',50,'SO-001');assert.equal(after.products[1].stock,1200);assert.equal(after.orders[0].total,16000);assert.equal(before.products[1].stock,1250);assert.equal(after.log.length,1);assert.throws(()=>approveOrder(after,'TR-002',50,'SO-001'),/already/)});
+test('invalid orders cannot reduce stock',()=>{for(const n of [-1,0,1.5,99999,NaN])assert.throws(()=>approveOrder(initialERP(),'TR-002',n,'test'));assert.equal(initialERP().products[1].stock,1250)});
+test('clinical workflow has 36 appointments and 24 fictional patients; transitions terminate',()=>{const data=appointments();assert.equal(data.length,36);assert.equal(new Set(data.map(a=>a.patient)).size,24);const scheduled=data.find(a=>a.status==='Scheduled')!;assert.equal(nextAppointment(scheduled).status,'Checked in');assert.equal(nextAppointment(nextAppointment(scheduled)).status,'Completed');assert.equal(nextAppointment(nextAppointment(nextAppointment(scheduled))).status,'Completed')});
